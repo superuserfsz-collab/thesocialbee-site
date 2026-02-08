@@ -1,0 +1,196 @@
+:root {
+  --yellow: #f4c430;
+  --black: #0f0f0f;
+  --red: #c62828;
+  --gray: #f5f5f5;
+  --text-dark: #1a1a1a;
+  --text-muted: #555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+  background: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* HEADER */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #eaeaea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--black);
+}
+
+.nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.nav-cta {
+  color: var(--red);
+}
+
+/* HERO */
+.hero {
+  padding: 90px 0;
+  background: linear-gradient(135deg, #fff, var(--gray));
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: var(--text-muted);
+  max-width: 520px;
+}
+
+.hero-note {
+  margin-top: 24px;
+  font-size: 0.9rem;
+  color: var(--red);
+}
+
+/* Bee graphic */
+.bee-graphic {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.bar {
+  width: 30px;
+  background: var(--yellow);
+  border-radius: 6px;
+}
+
+.b1 { height: 60px; }
+.b2 { height: 100px; background: var(--red); }
+.b3 { height: 140px; }
+
+/* SECTIONS */
+.section {
+  padding: 80px 0;
+}
+
+.section.alt {
+  background: var(--gray);
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+/* FEATURES */
+.feature-list {
+  list-style: none;
+}
+
+.feature-list li {
+  margin-bottom: 14px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--yellow);
+}
+
+/* STEPS */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.step span {
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+/* CONTACT */
+.contact-box {
+  text-align: center;
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--red);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--black);
+  color: #fff;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-right span {
+  margin-left: 18px;
+  opacity: 0.8;
+  cursor: pointer;
+}
